@@ -1,6 +1,6 @@
 # Auditoría estadística del motor
 
-Generado: 2026-11-30T16:23:50
+Generado: 2026-12-03T04:27:39
 
 Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad del modelo se corresponde con los aciertos reales.
 
