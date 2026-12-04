@@ -11148,5 +11148,82 @@
         "reason": "mercado_no_disponible"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "slug": "bologna-vs-as-roma-serie-a-2026-12-04",
+    "home": "Bologna",
+    "away": "AS Roma",
+    "league": "Serie A",
+    "prediccion": "Apuesta sin empate: Bologna",
+    "confianza": "Probabilidad: 50.8%",
+    "resultado_real": null,
+    "acerto": null,
+    "prob_original": 61.9,
+    "confidence_factor": 1.0,
+    "prob_adjusted": 50.8,
+    "bk_odds": 2.317,
+    "ev": 43.5,
+    "penalty": 0.0,
+    "ev_adjusted": 17.6,
+    "value_score": 14.7888,
+    "reason": "ok",
+    "version": "v1.2-clean-signal",
+    "stake_sugerido_pct": 3.36,
+    "stake_real_pct": 3.36,
+    "stake_modo": "activo",
+    "tipo_pick": "pick_exploratorio",
+    "base_pick": "Bologna",
+    "value_level": "alto",
+    "markets_evaluated": [
+      {
+        "market": "Bologna",
+        "ev_adjusted": 88.0,
+        "value_score": 148.4031,
+        "reason": "ok"
+      },
+      {
+        "market": "Doble oportunidad: Bologna",
+        "ev_adjusted": 41.5,
+        "value_score": 35.1213,
+        "reason": "ok"
+      },
+      {
+        "market": "Apuesta sin empate: Bologna",
+        "ev_adjusted": 17.6,
+        "value_score": 14.7888,
+        "reason": "ok"
+      },
+      {
+        "market": "AS Roma",
+        "ev_adjusted": -61.7,
+        "value_score": null,
+        "reason": "ev_negativo"
+      },
+      {
+        "market": "Apuesta sin empate: AS Roma",
+        "ev_adjusted": -58.2,
+        "value_score": null,
+        "reason": "ev_negativo"
+      },
+      {
+        "market": "Doble oportunidad: AS Roma",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "cuota_baja"
+      },
+      {
+        "market": "Over 2.5 goles",
+        "ev_adjusted": -21.6,
+        "value_score": null,
+        "reason": "ev_negativo"
+      },
+      {
+        "market": "Over 1.5 goles",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      }
+    ]
   }
 ]
