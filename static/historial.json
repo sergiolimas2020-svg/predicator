@@ -1,8 +1,85 @@
 {
-  "total": 223,
-  "aciertos": 142,
+  "total": 224,
+  "aciertos": 143,
   "porcentaje": 64,
   "ultimos": [
+    {
+      "fecha": "2026-12-05",
+      "slug": "monza-vs-como-serie-a-2026-12-05",
+      "home": "Monza",
+      "away": "Como",
+      "league": "Serie A",
+      "prediccion": "Apuesta sin empate: Monza",
+      "confianza": "Probabilidad: 51.4%",
+      "resultado_real": "2-0",
+      "acerto": true,
+      "prob_original": 61.9,
+      "confidence_factor": 1.0,
+      "prob_adjusted": 51.4,
+      "bk_odds": 2.569,
+      "ev": 59.1,
+      "penalty": 0.0,
+      "ev_adjusted": 32.0,
+      "value_score": 30.1925,
+      "reason": "ok",
+      "version": "v1.2-clean-signal",
+      "stake_sugerido_pct": 5.11,
+      "stake_real_pct": 5.11,
+      "stake_modo": "activo",
+      "tipo_pick": "pick_exploratorio",
+      "base_pick": "Monza",
+      "value_level": "alto",
+      "markets_evaluated": [
+        {
+          "market": "Monza",
+          "ev_adjusted": 187.1,
+          "value_score": 389.0635,
+          "reason": "ok"
+        },
+        {
+          "market": "Doble oportunidad: Monza",
+          "ev_adjusted": 89.9,
+          "value_score": 102.147,
+          "reason": "ok"
+        },
+        {
+          "market": "Apuesta sin empate: Monza",
+          "ev_adjusted": 32.0,
+          "value_score": 30.1925,
+          "reason": "ok"
+        },
+        {
+          "market": "Como",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "cuota_baja"
+        },
+        {
+          "market": "Apuesta sin empate: Como",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "cuota_baja"
+        },
+        {
+          "market": "Doble oportunidad: Como",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "cuota_baja"
+        },
+        {
+          "market": "Over 2.5 goles",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "cuota_baja"
+        },
+        {
+          "market": "Over 1.5 goles",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-04",
       "slug": "bologna-vs-as-roma-serie-a-2026-12-04",
@@ -826,34 +903,6 @@
       "stake_modo": "activo",
       "tipo_pick": "pick_suscripcion",
       "base_pick": "Philadelphia 76ers",
-      "value_level": "estadistico",
-      "markets_evaluated": []
-    },
-    {
-      "fecha": "2026-11-02",
-      "slug": "denver-nuggets-vs-portland-trail-blazers-nba-2026-11-02",
-      "home": "Denver Nuggets",
-      "away": "Portland Trail Blazers",
-      "league": "NBA",
-      "prediccion": "Denver Nuggets",
-      "confianza": "Probabilidad: 71.0%",
-      "resultado_real": "110-118",
-      "acerto": false,
-      "prob_original": 71.0,
-      "confidence_factor": 1.0,
-      "prob_adjusted": 71.0,
-      "bk_odds": null,
-      "ev": null,
-      "penalty": null,
-      "ev_adjusted": null,
-      "value_score": null,
-      "reason": "confianza",
-      "version": "v1.2-clean-signal",
-      "stake_sugerido_pct": 0.0,
-      "stake_real_pct": 0.0,
-      "stake_modo": "activo",
-      "tipo_pick": "pick_suscripcion",
-      "base_pick": "Denver Nuggets",
       "value_level": "estadistico",
       "markets_evaluated": []
     }

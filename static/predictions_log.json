@@ -11234,8 +11234,8 @@
     "league": "Serie A",
     "prediccion": "Apuesta sin empate: Monza",
     "confianza": "Probabilidad: 51.4%",
-    "resultado_real": null,
-    "acerto": null,
+    "resultado_real": "2-0",
+    "acerto": true,
     "prob_original": 61.9,
     "confidence_factor": 1.0,
     "prob_adjusted": 51.4,
@@ -11294,6 +11294,83 @@
         "ev_adjusted": null,
         "value_score": null,
         "reason": "cuota_baja"
+      },
+      {
+        "market": "Over 1.5 goles",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "slug": "cleveland-cavaliers-vs-orlando-magic-nba-2026-12-06",
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "league": "NBA",
+    "prediccion": "Cleveland Cavaliers",
+    "confianza": "Probabilidad: 53.3%",
+    "resultado_real": null,
+    "acerto": null,
+    "prob_original": 63.4,
+    "confidence_factor": 1.0,
+    "prob_adjusted": 53.3,
+    "bk_odds": 2.0,
+    "ev": 26.8,
+    "penalty": 0.0,
+    "ev_adjusted": 6.6,
+    "value_score": null,
+    "reason": "ev_insuficiente",
+    "version": "v1.2-clean-signal",
+    "stake_sugerido_pct": 1.65,
+    "stake_real_pct": 1.65,
+    "stake_modo": "activo",
+    "tipo_pick": "pick_exploratorio",
+    "base_pick": "Cleveland Cavaliers",
+    "value_level": "bajo",
+    "markets_evaluated": [
+      {
+        "market": "Cleveland Cavaliers",
+        "ev_adjusted": 6.6,
+        "value_score": null,
+        "reason": "ev_insuficiente"
+      },
+      {
+        "market": "Apuesta sin empate: Cleveland Cavaliers",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      },
+      {
+        "market": "Doble oportunidad: Cleveland Cavaliers",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      },
+      {
+        "market": "Orlando Magic",
+        "ev_adjusted": -37.5,
+        "value_score": null,
+        "reason": "ev_negativo"
+      },
+      {
+        "market": "Apuesta sin empate: Orlando Magic",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      },
+      {
+        "market": "Doble oportunidad: Orlando Magic",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
+      },
+      {
+        "market": "Over 2.5 goles",
+        "ev_adjusted": null,
+        "value_score": null,
+        "reason": "mercado_no_disponible"
       },
       {
         "market": "Over 1.5 goles",
