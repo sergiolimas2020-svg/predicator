@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "model_version": "v1.2-clean-signal",
   "shadow_mode": false,
   "shadow_until": "2026-06-15",
@@ -7,5 +7,16 @@
   "picks_suscripcion": [],
   "pick_gratuito": null,
   "pick_exploratorio": null,
-  "analisis_goles": []
+  "analisis_goles": [
+    {
+      "league": "Champions League",
+      "matchup": "Real Betis vs Como",
+      "market": "Over 1.5 goles",
+      "bk_odds": 1.98,
+      "prob_adjusted": 63.4,
+      "ev_adjusted": 19.6,
+      "confidence_factor": 0.9215,
+      "nota": "Análisis de goles — no es pick oficial"
+    }
+  ]
 }
