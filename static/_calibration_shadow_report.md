@@ -1,6 +1,6 @@
 # Calibración conservadora — propuesta SHADOW
 
-Generado: 2026-12-11T21:35:21
+Generado: 2026-12-12T20:17:46
 
 **Artefacto shadow.** No toca publicación oficial. El motor sigue sin calibrar (o con el calibrador global válido si lo hubiera). Una propuesta solo se acepta si Platt es monótono (A<0) **y** mejora el Brier en validación cruzada leave-one-out. No reintroduce EV/cuotas.
 
@@ -13,7 +13,7 @@ Generado: 2026-12-11T21:35:21
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | winner | 74 | 67.6% | 67.5% | +0.1% | -4.34276 | 2.177416 | 0.2101 → 0.2208 | rejected_no_cv_improvement |
 | over_1_5 | 49 | 79.6% | 79.5% | +0.1% | 2.001022 | -2.934252 | 0.1704 → 0.1688 | rejected_non_monotonic |
-| draw_no_bet | 46 | 52.2% | 64.1% | -11.9% | — | — | in-sample 0.2458 | disabled_market |
+| draw_no_bet | 47 | 51.1% | 63.9% | -12.8% | — | — | in-sample 0.2461 | disabled_market |
 | double_chance | 30 | 56.7% | 78.7% | -22.0% | — | — | in-sample 0.2715 | disabled_market |
 | over_2_5 | 21 | 61.9% | 69.8% | -7.9% | — | — | in-sample 0.1817 | disabled_market |
 | corners | 6 | 0% | 77.2% | -77.2% | — | — | in-sample 0.5969 | disabled_market |
