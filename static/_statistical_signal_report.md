@@ -1,23 +1,23 @@
 # Auditoría estadística del motor
 
-Generado: 2026-12-12T20:17:38
+Generado: 2026-12-13T19:38:19
 
 Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad del modelo se corresponde con los aciertos reales.
 
 ## Resumen
 
-- Picks resueltos evaluables: **227**
-- Acierto total: **63.0%**
-- Probabilidad media publicada: **71.3%**
-- Gap calibración (acierto - prob): **-8.3%**
-- Brier score: **0.2247**
+- Picks resueltos evaluables: **228**
+- Acierto total: **63.2%**
+- Probabilidad media publicada: **71.2%**
+- Gap calibración (acierto - prob): **-8.1%**
+- Brier score: **0.2248**
 
 ## Por banda de probabilidad
 
 | Grupo | N | Acierto | Prob. media | Gap | Brier |
 |---|---:|---:|---:|---:|---:|
 | 40-49% | 4 | 25.0% | 47.8% | -22.8% | 0.2413 |
-| 50-59% | 37 | 43.2% | 54.0% | -10.8% | 0.2557 |
+| 50-59% | 38 | 44.7% | 53.9% | -9.2% | 0.2554 |
 | 60-69% | 48 | 62.5% | 66.1% | -3.6% | 0.233 |
 | 70-79% | 89 | 64.0% | 75.2% | -11.1% | 0.2423 |
 | 80-89% | 46 | 78.3% | 83.8% | -5.5% | 0.1699 |
@@ -29,7 +29,7 @@ Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad de
 |---|---:|---:|---:|---:|---:|
 | winner | 74 | 67.6% | 67.5% | +0.0% | 0.2101 |
 | over_1_5 | 49 | 79.6% | 79.5% | +0.0% | 0.1704 |
-| draw_no_bet | 47 | 51.1% | 63.9% | -12.8% | 0.2461 |
+| draw_no_bet | 48 | 52.1% | 63.6% | -11.5% | 0.2461 |
 | double_chance | 30 | 56.7% | 78.7% | -22.1% | 0.2715 |
 | over_2_5 | 21 | 61.9% | 69.8% | -7.9% | 0.1817 |
 | corners | 6 | 0% | 77.2% | -77.2% | 0.5969 |
@@ -41,7 +41,7 @@ Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad de
 | NBA | 51 | 74.5% | 68.8% | +5.7% | 0.1936 |
 | Mundial 2026 | 40 | 77.5% | 79.4% | -1.9% | 0.1786 |
 | Brasileirao | 38 | 57.9% | 73.5% | -15.6% | 0.2359 |
-| Serie A | 29 | 51.7% | 60.3% | -8.5% | 0.2345 |
+| Serie A | 30 | 53.3% | 59.9% | -6.6% | 0.2349 |
 | La Liga | 13 | 30.8% | 69.4% | -38.6% | 0.3691 |
 | Copa Sudamericana | 9 | 66.7% | 74.4% | -7.7% | 0.2129 |
 | Liga Colombiana | 9 | 77.8% | 75.5% | +2.3% | 0.1625 |

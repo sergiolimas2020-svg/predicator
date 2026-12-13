@@ -1,8 +1,85 @@
 {
-  "total": 227,
-  "aciertos": 143,
+  "total": 228,
+  "aciertos": 144,
   "porcentaje": 63,
   "ultimos": [
+    {
+      "fecha": "2026-12-12",
+      "slug": "como-vs-bologna-serie-a-2026-12-12",
+      "home": "Como",
+      "away": "Bologna",
+      "league": "Serie A",
+      "prediccion": "Apuesta sin empate: Como",
+      "confianza": "Probabilidad: 50.4%",
+      "resultado_real": "2-1",
+      "acerto": true,
+      "prob_original": 61.9,
+      "confidence_factor": 1.0,
+      "prob_adjusted": 50.4,
+      "bk_odds": 2.213,
+      "ev": 37.0,
+      "penalty": 0.0,
+      "ev_adjusted": 11.6,
+      "value_score": null,
+      "reason": "ev_insuficiente",
+      "version": "v1.2-clean-signal",
+      "stake_sugerido_pct": 2.38,
+      "stake_real_pct": 2.38,
+      "stake_modo": "activo",
+      "tipo_pick": "pick_exploratorio",
+      "base_pick": "Como",
+      "value_level": "medio",
+      "markets_evaluated": [
+        {
+          "market": "Como",
+          "ev_adjusted": 39.9,
+          "value_score": 55.8088,
+          "reason": "ok"
+        },
+        {
+          "market": "Apuesta sin empate: Como",
+          "ev_adjusted": 11.6,
+          "value_score": null,
+          "reason": "ev_insuficiente"
+        },
+        {
+          "market": "Doble oportunidad: Como",
+          "ev_adjusted": 10.5,
+          "value_score": null,
+          "reason": "ev_insuficiente"
+        },
+        {
+          "market": "Bologna",
+          "ev_adjusted": 13.1,
+          "value_score": null,
+          "reason": "ev_insuficiente"
+        },
+        {
+          "market": "Apuesta sin empate: Bologna",
+          "ev_adjusted": -25.2,
+          "value_score": null,
+          "reason": "ev_negativo"
+        },
+        {
+          "market": "Doble oportunidad: Bologna",
+          "ev_adjusted": -10.0,
+          "value_score": null,
+          "reason": "ev_negativo"
+        },
+        {
+          "market": "Over 2.5 goles",
+          "ev_adjusted": -32.3,
+          "value_score": null,
+          "reason": "ev_negativo"
+        },
+        {
+          "market": "Over 1.5 goles",
+          "ev_adjusted": 2.2,
+          "value_score": null,
+          "reason": "ev_insuficiente"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-11",
       "slug": "udinese-vs-frosinone-serie-a-2026-12-11",
@@ -924,34 +1001,6 @@
       "stake_modo": "activo",
       "tipo_pick": "pick_suscripcion",
       "base_pick": "Oklahoma City Thunder",
-      "value_level": "estadistico",
-      "markets_evaluated": []
-    },
-    {
-      "fecha": "2026-11-04",
-      "slug": "detroit-pistons-vs-philadelphia-76ers-nba-2026-11-04",
-      "home": "Detroit Pistons",
-      "away": "Philadelphia 76ers",
-      "league": "NBA",
-      "prediccion": "Detroit Pistons",
-      "confianza": "Probabilidad: 72.2%",
-      "resultado_real": "106-112",
-      "acerto": false,
-      "prob_original": 72.2,
-      "confidence_factor": 1.0,
-      "prob_adjusted": 72.2,
-      "bk_odds": null,
-      "ev": null,
-      "penalty": null,
-      "ev_adjusted": null,
-      "value_score": null,
-      "reason": "confianza",
-      "version": "v1.2-clean-signal",
-      "stake_sugerido_pct": 0.0,
-      "stake_real_pct": 0.0,
-      "stake_modo": "activo",
-      "tipo_pick": "pick_suscripcion",
-      "base_pick": "Detroit Pistons",
       "value_level": "estadistico",
       "markets_evaluated": []
     }
