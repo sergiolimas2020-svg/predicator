@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "total_fixtures": 2,
+  "matches": [
+    {
+      "matchup": "Cleveland Cavaliers vs San Antonio Spurs",
+      "league": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "probabilities": {
+        "win_home": 40.7,
+        "draw": 0.0,
+        "win_away": 59.3,
+        "over_2_5": null,
+        "over_1_5": null
+      },
+      "favorite": "San Antonio Spurs",
+      "stats_complete": true,
+      "confidence_factor": 1.0,
+      "is_nba": true,
+      "lambda_home": null,
+      "lambda_away": null,
+      "elo_home": null,
+      "elo_away": null,
+      "danger": null,
+      "markets_explored": {
+        "available": [],
+        "unavailable": [
+          {
+            "group": "football_props",
+            "status": "unavailable",
+            "reason": "NBA no usa markets de fútbol"
+          }
+        ]
+      }
+    },
+    {
+      "matchup": "Portland Trail Blazers vs Denver Nuggets",
+      "league": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "probabilities": {
+        "win_home": 35.0,
+        "draw": 0.0,
+        "win_away": 65.0,
+        "over_2_5": null,
+        "over_1_5": null
+      },
+      "favorite": "Denver Nuggets",
+      "stats_complete": true,
+      "confidence_factor": 1.0,
+      "is_nba": true,
+      "lambda_home": null,
+      "lambda_away": null,
+      "elo_home": null,
+      "elo_away": null,
+      "danger": null,
+      "markets_explored": {
+        "available": [],
+        "unavailable": [
+          {
+            "group": "football_props",
+            "status": "unavailable",
+            "reason": "NBA no usa markets de fútbol"
+          }
+        ]
+      }
+    }
+  ],
+  "nota": "Análisis estadístico de todos los partidos del día. Probabilidades crudas del modelo (sin ajuste por liga ni mercado). No incluye recomendación de apuesta — ver value_picks y featured_pick para picks oficiales."
+}
