@@ -1,4 +1,19 @@
 {
+  "Coquimbo Unido": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 5,
+      "partidos": 30,
+      "ganados": 13,
+      "empatados": 5,
+      "perdidos": 12,
+      "goles_favor": 45,
+      "goles_contra": 40,
+      "diferencia": 5,
+      "puntos": 44
+    }
+  },
   "Universidad Católica": {
     "corners": {},
     "goals": {},
@@ -12,81 +27,6 @@
       "goles_contra": 41,
       "diferencia": 20,
       "puntos": 55
-    }
-  },
-  "Audax Italiano": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 13,
-      "partidos": 30,
-      "ganados": 8,
-      "empatados": 10,
-      "perdidos": 12,
-      "goles_favor": 32,
-      "goles_contra": 40,
-      "diferencia": -8,
-      "puntos": 34
-    }
-  },
-  "Cobresal": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 14,
-      "partidos": 30,
-      "ganados": 9,
-      "empatados": 6,
-      "perdidos": 15,
-      "goles_favor": 43,
-      "goles_contra": 54,
-      "diferencia": -11,
-      "puntos": 33
-    }
-  },
-  "Deportes Limache": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 6,
-      "partidos": 30,
-      "ganados": 13,
-      "empatados": 4,
-      "perdidos": 13,
-      "goles_favor": 51,
-      "goles_contra": 45,
-      "diferencia": 6,
-      "puntos": 43
-    }
-  },
-  "Huachipato": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 11,
-      "partidos": 30,
-      "ganados": 10,
-      "empatados": 8,
-      "perdidos": 12,
-      "goles_favor": 37,
-      "goles_contra": 44,
-      "diferencia": -7,
-      "puntos": 38
-    }
-  },
-  "Everton CD": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 4,
-      "partidos": 30,
-      "ganados": 12,
-      "empatados": 8,
-      "perdidos": 10,
-      "goles_favor": 49,
-      "goles_contra": 39,
-      "diferencia": 10,
-      "puntos": 44
     }
   },
   "La Serena": {
@@ -119,34 +59,49 @@
       "puntos": 35
     }
   },
-  "Colo Colo": {
+  "Cobresal": {
     "corners": {},
     "goals": {},
     "position": {
-      "posicion": 1,
+      "posicion": 14,
       "partidos": 30,
-      "ganados": 20,
-      "empatados": 5,
-      "perdidos": 5,
-      "goles_favor": 64,
-      "goles_contra": 33,
-      "diferencia": 31,
-      "puntos": 65
+      "ganados": 9,
+      "empatados": 6,
+      "perdidos": 15,
+      "goles_favor": 43,
+      "goles_contra": 54,
+      "diferencia": -11,
+      "puntos": 33
     }
   },
-  "Universidad de Chile": {
+  "Ñublense": {
     "corners": {},
     "goals": {},
     "position": {
-      "posicion": 2,
+      "posicion": 8,
       "partidos": 30,
-      "ganados": 17,
-      "empatados": 6,
-      "perdidos": 7,
-      "goles_favor": 53,
-      "goles_contra": 24,
-      "diferencia": 29,
-      "puntos": 57
+      "ganados": 11,
+      "empatados": 9,
+      "perdidos": 10,
+      "goles_favor": 37,
+      "goles_contra": 44,
+      "diferencia": -7,
+      "puntos": 42
+    }
+  },
+  "Huachipato": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 11,
+      "partidos": 30,
+      "ganados": 10,
+      "empatados": 8,
+      "perdidos": 12,
+      "goles_favor": 37,
+      "goles_contra": 44,
+      "diferencia": -7,
+      "puntos": 38
     }
   },
   "Palestino": {
@@ -179,6 +134,51 @@
       "puntos": 26
     }
   },
+  "Audax Italiano": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 13,
+      "partidos": 30,
+      "ganados": 8,
+      "empatados": 10,
+      "perdidos": 12,
+      "goles_favor": 32,
+      "goles_contra": 40,
+      "diferencia": -8,
+      "puntos": 34
+    }
+  },
+  "Deportes Limache": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 6,
+      "partidos": 30,
+      "ganados": 13,
+      "empatados": 4,
+      "perdidos": 13,
+      "goles_favor": 51,
+      "goles_contra": 45,
+      "diferencia": 6,
+      "puntos": 43
+    }
+  },
+  "Everton CD": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 4,
+      "partidos": 30,
+      "ganados": 12,
+      "empatados": 8,
+      "perdidos": 10,
+      "goles_favor": 49,
+      "goles_contra": 39,
+      "diferencia": 10,
+      "puntos": 44
+    }
+  },
   "Unión La Calera": {
     "corners": {},
     "goals": {},
@@ -192,6 +192,21 @@
       "goles_contra": 44,
       "diferencia": -16,
       "puntos": 33
+    }
+  },
+  "Universidad de Chile": {
+    "corners": {},
+    "goals": {},
+    "position": {
+      "posicion": 2,
+      "partidos": 30,
+      "ganados": 17,
+      "empatados": 6,
+      "perdidos": 7,
+      "goles_favor": 53,
+      "goles_contra": 24,
+      "diferencia": 29,
+      "puntos": 57
     }
   },
   "Deportes Concepcion": {
@@ -209,34 +224,19 @@
       "puntos": 39
     }
   },
-  "Coquimbo Unido": {
+  "Colo Colo": {
     "corners": {},
     "goals": {},
     "position": {
-      "posicion": 5,
+      "posicion": 1,
       "partidos": 30,
-      "ganados": 13,
+      "ganados": 20,
       "empatados": 5,
-      "perdidos": 12,
-      "goles_favor": 45,
-      "goles_contra": 40,
-      "diferencia": 5,
-      "puntos": 44
-    }
-  },
-  "Ñublense": {
-    "corners": {},
-    "goals": {},
-    "position": {
-      "posicion": 8,
-      "partidos": 30,
-      "ganados": 11,
-      "empatados": 9,
-      "perdidos": 10,
-      "goles_favor": 37,
-      "goles_contra": 44,
-      "diferencia": -7,
-      "puntos": 42
+      "perdidos": 5,
+      "goles_favor": 64,
+      "goles_contra": 33,
+      "diferencia": 31,
+      "puntos": 65
     }
   },
   "Colo-Colo": {
@@ -345,7 +345,7 @@
     }
   },
   "_metadata": {
-    "fecha_actualizacion": "2026-12-20T10:30:33.717763",
+    "fecha_actualizacion": "2026-12-21T12:29:32.657363",
     "liga": "chile",
     "fuente": "ESPN API"
   }

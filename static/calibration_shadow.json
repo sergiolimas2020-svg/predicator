@@ -1,7 +1,7 @@
 {
   "is_shadow": true,
   "note": "PROPUESTA shadow de calibración por mercado. El motor NO lee este archivo. Producción sigue usando static/calibrator.json (global) con el guard A<0. No activar hasta validar.",
-  "generated_at": "2026-12-20T10:30:29",
+  "generated_at": "2026-12-21T12:29:26",
   "model_version": "v1.2-clean-signal",
   "min_samples": 20,
   "active_markets": [
@@ -31,17 +31,17 @@
       "proposed_calibrator": null
     },
     "winner": {
-      "n": 77,
-      "hit_rate": 66.2,
-      "avg_prob": 67.6,
-      "cal_gap": -1.4,
-      "A": -3.702644,
-      "B": 1.815509,
+      "n": 78,
+      "hit_rate": 66.7,
+      "avg_prob": 67.5,
+      "cal_gap": -0.8,
+      "A": -3.440875,
+      "B": 1.616619,
       "valid_monotonic": true,
-      "brier_in_sample_before": 0.217,
-      "brier_in_sample_after": 0.2174,
-      "brier_cv_before": 0.217,
-      "brier_cv_after": 0.2275,
+      "brier_in_sample_before": 0.2165,
+      "brier_in_sample_after": 0.2169,
+      "brier_cv_before": 0.2165,
+      "brier_cv_after": 0.2268,
       "status": "rejected_no_cv_improvement",
       "proposed_calibrator": null
     },
