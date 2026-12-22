@@ -1,9 +1,9 @@
 {
-  "n": 232,
-  "brier": 0.2267,
-  "brier_baseline": 0.2333,
-  "acierto_global": 62.9,
-  "actualizado": "2026-12-21",
+  "n": 234,
+  "brier": 0.2277,
+  "brier_baseline": 0.2336,
+  "acierto_global": 62.8,
+  "actualizado": "2026-12-22",
   "buckets": [
     {
       "rango": "50-60%",
@@ -13,15 +13,15 @@
     },
     {
       "rango": "60-70%",
-      "n": 49,
+      "n": 50,
       "prob_predicha": 66.1,
-      "acierto_real": 63.3
+      "acierto_real": 64.0
     },
     {
       "rango": "70-80%",
-      "n": 91,
+      "n": 92,
       "prob_predicha": 75.1,
-      "acierto_real": 62.6
+      "acierto_real": 62.0
     },
     {
       "rango": "80-90%",
