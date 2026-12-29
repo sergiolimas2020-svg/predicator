@@ -1,8 +1,85 @@
 {
-  "total": 235,
-  "aciertos": 147,
+  "total": 236,
+  "aciertos": 148,
   "porcentaje": 63,
   "ultimos": [
+    {
+      "fecha": "2026-12-27",
+      "slug": "houston-rockets-vs-oklahoma-city-thunder-nba-2026-12-27",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "league": "NBA",
+      "prediccion": "Oklahoma City Thunder",
+      "confianza": "Probabilidad: 52.3%",
+      "resultado_real": "102-119",
+      "acerto": true,
+      "prob_original": 63.5,
+      "confidence_factor": 1.0,
+      "prob_adjusted": 52.3,
+      "bk_odds": 10.5,
+      "ev": 566.8,
+      "penalty": 0.0,
+      "ev_adjusted": 448.7,
+      "value_score": 1055.0621,
+      "reason": "ok",
+      "version": "v1.2-clean-signal",
+      "stake_sugerido_pct": 11.82,
+      "stake_real_pct": 11.82,
+      "stake_modo": "activo",
+      "tipo_pick": "pick_gratuito",
+      "base_pick": "Oklahoma City Thunder",
+      "value_level": "alto",
+      "markets_evaluated": [
+        {
+          "market": "Oklahoma City Thunder",
+          "ev_adjusted": 448.7,
+          "value_score": 1055.0621,
+          "reason": "ok"
+        },
+        {
+          "market": "Houston Rockets",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "cuota_baja"
+        },
+        {
+          "market": "Apuesta sin empate: Houston Rockets",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        },
+        {
+          "market": "Doble oportunidad: Houston Rockets",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        },
+        {
+          "market": "Apuesta sin empate: Oklahoma City Thunder",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        },
+        {
+          "market": "Doble oportunidad: Oklahoma City Thunder",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        },
+        {
+          "market": "Over 2.5 goles",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        },
+        {
+          "market": "Over 1.5 goles",
+          "ev_adjusted": null,
+          "value_score": null,
+          "reason": "mercado_no_disponible"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-26",
       "slug": "utah-jazz-vs-indiana-pacers-nba-2026-12-26",
@@ -1022,34 +1099,6 @@
       "stake_modo": "activo",
       "tipo_pick": "pick_suscripcion",
       "base_pick": "Oklahoma City Thunder",
-      "value_level": "estadistico",
-      "markets_evaluated": []
-    },
-    {
-      "fecha": "2026-11-18",
-      "slug": "sacramento-kings-vs-phoenix-suns-nba-2026-11-18",
-      "home": "Sacramento Kings",
-      "away": "Phoenix Suns",
-      "league": "NBA",
-      "prediccion": "Phoenix Suns",
-      "confianza": "Probabilidad: 75.9%",
-      "resultado_real": "107-128",
-      "acerto": true,
-      "prob_original": 75.9,
-      "confidence_factor": 1.0,
-      "prob_adjusted": 75.9,
-      "bk_odds": null,
-      "ev": null,
-      "penalty": null,
-      "ev_adjusted": null,
-      "value_score": null,
-      "reason": "confianza",
-      "version": "v1.2-clean-signal",
-      "stake_sugerido_pct": 0.0,
-      "stake_real_pct": 0.0,
-      "stake_modo": "activo",
-      "tipo_pick": "pick_gratuito",
-      "base_pick": "Phoenix Suns",
       "value_level": "estadistico",
       "markets_evaluated": []
     }
