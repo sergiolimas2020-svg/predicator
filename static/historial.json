@@ -1,8 +1,36 @@
 {
-  "total": 240,
-  "aciertos": 151,
+  "total": 241,
+  "aciertos": 152,
   "porcentaje": 63,
   "ultimos": [
+    {
+      "fecha": "2027-01-01",
+      "slug": "detroit-pistons-vs-orlando-magic-nba-2027-01-01",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "league": "NBA",
+      "prediccion": "Detroit Pistons",
+      "confianza": "Probabilidad: 72.3%",
+      "resultado_real": "119-104",
+      "acerto": true,
+      "prob_original": 72.3,
+      "confidence_factor": 1.0,
+      "prob_adjusted": 72.3,
+      "bk_odds": null,
+      "ev": null,
+      "penalty": null,
+      "ev_adjusted": null,
+      "value_score": null,
+      "reason": "confianza",
+      "version": "v1.2-clean-signal",
+      "stake_sugerido_pct": 0.0,
+      "stake_real_pct": 0.0,
+      "stake_modo": "activo",
+      "tipo_pick": "pick_gratuito",
+      "base_pick": "Detroit Pistons",
+      "value_level": "estadistico",
+      "markets_evaluated": []
+    },
     {
       "fecha": "2026-12-30",
       "slug": "chicago-bulls-vs-boston-celtics-nba-2026-12-30",
@@ -1073,34 +1101,6 @@
           "reason": "mercado_no_disponible"
         }
       ]
-    },
-    {
-      "fecha": "2026-11-20",
-      "slug": "detroit-pistons-vs-toronto-raptors-nba-2026-11-20",
-      "home": "Detroit Pistons",
-      "away": "Toronto Raptors",
-      "league": "NBA",
-      "prediccion": "Detroit Pistons",
-      "confianza": "Probabilidad: 71.7%",
-      "resultado_real": "102-105",
-      "acerto": false,
-      "prob_original": 71.7,
-      "confidence_factor": 1.0,
-      "prob_adjusted": 71.7,
-      "bk_odds": null,
-      "ev": null,
-      "penalty": null,
-      "ev_adjusted": null,
-      "value_score": null,
-      "reason": "confianza",
-      "version": "v1.2-clean-signal",
-      "stake_sugerido_pct": 0.0,
-      "stake_real_pct": 0.0,
-      "stake_modo": "activo",
-      "tipo_pick": "pick_suscripcion",
-      "base_pick": "Detroit Pistons",
-      "value_level": "estadistico",
-      "markets_evaluated": []
     }
   ]
 }

@@ -1,16 +1,16 @@
 # Auditoría estadística del motor
 
-Generado: 2027-01-01T13:18:38
+Generado: 2027-01-02T11:51:00
 
 Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad del modelo se corresponde con los aciertos reales.
 
 ## Resumen
 
-- Picks resueltos evaluables: **240**
-- Acierto total: **62.9%**
+- Picks resueltos evaluables: **241**
+- Acierto total: **63.1%**
 - Probabilidad media publicada: **71.1%**
-- Gap calibración (acierto - prob): **-8.1%**
-- Brier score: **0.2272**
+- Gap calibración (acierto - prob): **-8.0%**
+- Brier score: **0.2265**
 
 ## Por banda de probabilidad
 
@@ -19,7 +19,7 @@ Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad de
 | 40-49% | 5 | 20.0% | 48.1% | -28.1% | 0.2414 |
 | 50-59% | 40 | 47.5% | 54.0% | -6.5% | 0.2527 |
 | 60-69% | 50 | 64.0% | 66.1% | -2.1% | 0.228 |
-| 70-79% | 96 | 62.5% | 75.2% | -12.7% | 0.2497 |
+| 70-79% | 97 | 62.9% | 75.1% | -12.2% | 0.248 |
 | 80-89% | 46 | 78.3% | 83.8% | -5.5% | 0.1699 |
 | 90-99% | 3 | 100% | 93.3% | +6.7% | 0.0047 |
 
@@ -27,7 +27,7 @@ Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad de
 
 | Grupo | N | Acierto | Prob. media | Gap | Brier |
 |---|---:|---:|---:|---:|---:|
-| winner | 86 | 66.3% | 67.6% | -1.3% | 0.2188 |
+| winner | 87 | 66.7% | 67.7% | -1.0% | 0.2172 |
 | over_1_5 | 49 | 79.6% | 79.5% | +0.0% | 0.1704 |
 | draw_no_bet | 48 | 52.1% | 63.6% | -11.5% | 0.2461 |
 | double_chance | 30 | 56.7% | 78.7% | -22.1% | 0.2715 |
@@ -38,7 +38,7 @@ Este reporte NO usa cuotas, EV ni ROI. Evalúa únicamente si la probabilidad de
 
 | Grupo | N | Acierto | Prob. media | Gap | Brier |
 |---|---:|---:|---:|---:|---:|
-| NBA | 63 | 71.4% | 68.7% | +2.7% | 0.2085 |
+| NBA | 64 | 71.9% | 68.8% | +3.1% | 0.2065 |
 | Mundial 2026 | 40 | 77.5% | 79.4% | -1.9% | 0.1786 |
 | Brasileirao | 38 | 57.9% | 73.5% | -15.6% | 0.2359 |
 | Serie A | 30 | 53.3% | 59.9% | -6.6% | 0.2349 |
